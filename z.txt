@@ -1,0 +1,8 @@
+text = doc["text"]
+                print(text)
+                context += text
+                langchain_doc = Document(page_content=text)
+                # Parse into nodes
+                nodes = parser.get_nodes_from_documents([langchain_doc])
+                node_list.append(nodes)
+            

@@ -1,0 +1,3 @@
+```json
+{"query": "What kind of stock does Warren Buffet prefer?", "relevant_passages": ["Warren Buffet prefers common stock over preferred stock"], "hard_negatives": ["Why does Warren Buffet prefer common stock?", "What are the characteristics of preferred stock?", "What is Warren Buffet's investment philosophy?", "How do common stocks perform compared to preferred stocks?", "What are the risks associated with common stock?"]}
+```
